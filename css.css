@@ -1,0 +1,207 @@
+/* 기본 초기화 및 폰트 설정 */
+@import url('https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Galmuri9';
+    font-weight: 300;
+}
+
+body {
+    background-image: url('판자.jpg');
+    background-size: 150px auto;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    text-align: center;
+    padding-bottom: 100px;
+}
+
+/* 헤더 스타일 */
+header {
+    margin: 25px auto 40px auto;
+    display: inline-block;
+    padding: 20px 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* 여기수정!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+    top: 20px;
+    z-index: 500;
+    background-color: beige;
+}
+
+h1 {
+    color: #333;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.header-subtitle {
+    font-size: 1.5rem;
+    color: #555;
+}
+
+/* 레이아웃 컨테이너 */
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+
+}
+
+.gallery-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 공통 카드 스타일 */
+.card {
+    float: left;
+    width: 31.33%;
+    margin: 1%;
+    background-image: none;
+    padding: 45px 35px px 35px;
+
+    position: relative;
+    transform: rotate(-0deg);
+    transition: transform 0, z-index 0s;
+    background-image: url('액액액자.webp');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    image-rendering: pixelated;
+    height: 400px;
+}
+
+.card:hover {
+    transform: scale(1.05) rotate(0deg);
+    z-index: 1000;
+}
+
+.dbsghks {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    height: 90px;
+    width: 80%;
+    object-fit: contain;
+    padding: 0;
+    margin-top: 95px;
+    margin-bottom: 0px;
+    display: block;
+}
+
+    
+
+.dbsghks:active {
+    position: fixed;
+    transform: scale(7.3);
+    transition: transform 0.1s;
+    z-index: 999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999;
+   
+}
+
+.wjdwls {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    height: 130px;
+    width: 80%;
+    height: 120px;
+    object-fit: contain;
+    padding: 0;
+    margin-top: 85px;
+    margin-bottom: -20px;
+    display: block;
+}
+
+.gyqls {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    height: 130px;
+    width: 80%;
+    height: 120px;
+    object-fit: contain;
+    padding: 0;
+    margin-top: 85px;
+    margin-bottom: -20px;
+    display: block;
+}
+
+.cksdus {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    height: 130px;
+    width: 80%;
+    height: 150px;
+    object-fit: contain;
+    padding: 0;
+    margin-top: 50px;
+    margin-bottom: -25px;
+    display: block;
+
+}
+
+.xogus {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    height: 150px;
+    width: 80%;
+    
+    object-fit: contain;
+    padding: 0;
+    margin-top: 70px;
+    margin-bottom: -35px;
+    display: block;
+}
+
+.card:hover .secret {
+    visibility: visible;
+    opacity: 1;
+}
+
+.secret {
+    visibility: hidden;
+    opacity: 0;
+    
+}
+
+.card h2 {
+    color: #000000;
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+/*  */
+.card p {
+    color: #000000;
+    padding-left: 50px;
+    padding-right: 35px;
+    font-size: 1.1rem;
+    text-align: left;
+    line-height: 1.4;
+}
+
+
+
+.card-park 
+
+/*<!-- 팀원 카드 시작 */
+/* <div class="card"> */
+/* <!-- 개인별로 배지 추가하기 (absolute 실습) --> */
+/* <!-- <div class="badge" style="position: absolute; ...">Hot🔥</div> --> */
+/*              */
+/* <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&auto=format&fit=crop&q=60" alt="바다 풍경"> */
+/* <h2>✨ 000의 꿈</h2> */
+/* <p>🌊 1. 바다 가서 서핑 배우기</p> */
+/* <p>💻 2. 첫 웹사이트 배포하기</p> */
+/*              */
+/* <!-- 개인별로 비밀 메모 추가하기 (visibility 실습) --> */
+/* <!-- <div class="secret-memo" style="visibility: hidden;">🤫 TMI: 수영 못함</div> --> */
+/* </div> */
+/* <!-- 팀원 카드 끝 --> */
